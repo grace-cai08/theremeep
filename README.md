@@ -16,6 +16,8 @@ Theremeep is a playful instrument-robot inspired by the theremin, adapted from m
 * 9 female/male wires
 * jumper wires
 * HC-SR04 Distance sensor
+* 3D printer access (optional)
+* 12x heat-set inserts (optional)
 
 ## Project Structure
 
@@ -68,14 +70,17 @@ In case the digits on the diagram are difficult to read, below is a list of each
 These instructions assume that the user already has the Arduino IDE installed, Processing installed, and the required hardware components.
 
 1. Clone this repository by either clicking the download icon or with `git clone https://github.com/grace-cai08/theremeep.git`
-
 2. Assemble the components. (See the Fritzing diagram)
-
 3. Run `arduino.ino`, open the serial montior and make sure that you can see input streams from all components. Close the monitor afterwards.
-
 4. Run `theremeep.pde`, ensure that the port number (for the ESP32) and baud rate is correct.
-
 5. The program is supposed to run at full screen, press `Esc` to exit.
+
+If you would like to print the enclosures made for this project, follow the below instructions:
+1. Install all the `.stl` files from the 3d-models folder.
+2. Upload the files to your 3d print software of choice (I used Ultimaker Cura)
+3. None of the pieces need supports, send it to the printer/save it to your drive and your enclosures are ready!
+
+*Note: the joystick case (`joystick-case.stl`) was found at ![this link](https://makerworld.com/en/models/558469-joystick-module-protection-case#profileId-477600). Credits to designer Simple.
 
 ## Instrument functions
 

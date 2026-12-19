@@ -80,7 +80,7 @@ If you would like to print the enclosures made for this project, follow the belo
 2. Upload the files to your 3d print software of choice (I used Ultimaker Cura)
 3. None of the pieces need supports, send it to the printer/save it to your drive and your enclosures are ready!
 
-*Note: the joystick case (`joystick-case.stl`) was found at ![this link](https://makerworld.com/en/models/558469-joystick-module-protection-case#profileId-477600). Credits to designer Simple.
+*Note: the joystick case (`joystick-case.stl`) was found at [this link](https://makerworld.com/en/models/558469-joystick-module-protection-case#profileId-477600). Credits to designer Simple.
 
 ## Instrument functions
 
